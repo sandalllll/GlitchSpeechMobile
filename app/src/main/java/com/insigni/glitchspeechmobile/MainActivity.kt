@@ -1,5 +1,6 @@
 package com.insigni.glitchspeechmobile
 
+import android.content.Context
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -17,7 +18,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             GlitchSpeechMobileTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    ChatScreen(innerPadding)
+                    ChatScreen(innerPadding, this as Context)
                 }
             }
         }

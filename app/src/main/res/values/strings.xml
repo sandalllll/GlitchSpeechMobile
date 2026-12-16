@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">GlitchSpeechMobile</string>
+    <string name="ok">Ok</string>
+    <string name="Shortcut">Shortcut</string>
+    <string name="back">Back</string>
+    <string name="hostname">Hostname</string>
+    <string name="port">Port</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
 </resources>

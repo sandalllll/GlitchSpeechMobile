@@ -14,6 +14,8 @@ class ChatScreenViewModel : ViewModel() {
     private val _uiState = MutableStateFlow(ChatScreenUiState())
     val uiState: StateFlow<ChatScreenUiState> = _uiState
 
+    private var goDeep = false
+
     private var username = ""
 
     init {
@@ -77,5 +79,15 @@ class ChatScreenViewModel : ViewModel() {
                 addErrorMessage(e.message)
             }
         }
+    }
+
+    fun GoDeepSet() {
+        goDeep = true
+    }
+
+    fun GoDeepTestNSet() : Boolean {
+        val t = goDeep
+        goDeep = false
+        return t
     }
 }
