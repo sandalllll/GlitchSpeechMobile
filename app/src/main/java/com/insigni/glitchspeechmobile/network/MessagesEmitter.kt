@@ -40,7 +40,7 @@ object MessagesEmitter {
                     sc = SocketChannel.open()
                 } catch (e: IOException) {
                     emit(Result.failure(IOException("Failed to init client socket.")))
-                    return@flow
+                    continue
                 }
                 try {sc.configureBlocking(true);} catch (_:IOException) {}
                 try
@@ -50,7 +50,7 @@ object MessagesEmitter {
                 catch (e:Exception)
                 {
                     emit(Result.failure(IOException("IP or PORT is unreachable or does not exist. " + (e.message?: ""))))
-                    return@flow
+                    continue
                 }
                 try {sc.configureBlocking(false);} catch (_:IOException) {}
 
